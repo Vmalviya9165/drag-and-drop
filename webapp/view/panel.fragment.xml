@@ -1,0 +1,44 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:layout="sap.ui.layout"
+>
+    <Panel
+        class="customPanel"
+        expandable="false"
+        backgroundDesign="Translucent"
+    >
+        <!-- Panel Header (custom layout) -->
+        <headerToolbar>
+            <Toolbar class="panelHeader">
+                <HBox>
+                    <ToolbarSpacer />
+                    <ToolbarSpacer />
+
+                    <Label
+                        class="circleLabel"
+                        textAlign="Initial"
+                        text="{panel>/orderId}"
+                    />
+                    <ToolbarSpacer />
+                    <Text
+                        text="{panel>/modelType}"
+                        class="modelLabel"
+                    />
+                </HBox>
+            </Toolbar>
+        </headerToolbar>
+
+        <!-- Panel Content -->
+        <HBox class="panelBody">
+            <Text
+                text="Order No."
+                class="orderText"
+            />
+            <Label
+                textAlign="Initial"
+                text="{panel>/orderId}"
+            />
+        </HBox>
+    </Panel>
+</core:FragmentDefinition>

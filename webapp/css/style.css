@@ -1,0 +1,108 @@
+.customPanel {
+  border: 2px solid #002c5f;
+  width: 100%;
+  margin: 0.2rem 0;
+  box-sizing: border-box;
+  background-color: #e36fc4;
+  padding: 0;
+}
+/* .phaseColumn{
+    background-color: aquamarine;
+} */
+/* Header area */
+
+.phaseHeader {
+  background-color: #ffeb3b; /* bright yellow */
+  font-weight: bold;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.3rem;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: #000;
+}
+
+.panelHeader {
+  padding: 0.3rem 0.5rem;
+  border-bottom: 1px solid #002c5f;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 0.5rem;
+  background-color: aqua;
+}
+.fg1 {
+    background-color: #fdda24;
+}
+
+/* Circle number */
+.circleLabel {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  border-radius: 50%;
+  background-color: #8cd211;
+  border: 2px solid #002c5f;
+  font-weight: bold;
+  color: black;
+  font-size: 0.8rem;
+}
+
+/* Aircraft model type */
+.modelLabel {
+  font-weight: bold;
+  color: black;
+  font-size: 0.9rem;
+}
+
+/* Content area */
+.panelBody {
+  padding: 1rem;
+  text-align: center;
+  min-height: 4rem;
+}
+
+.orderText {
+  font-style: italic;
+  color: black;
+}
+
+.blueHeader {
+  background-color: #539ed4;
+}
+.magentaHeader {
+  background-color: #e36fc4;
+}
+.greenHeader {
+  background-color: #8cd211;
+}
+.yellowHeader {
+  background-color: #fdda24;
+}
+.orangeHeader {
+  background-color: #f18d05;
+}
+.phaseColumnWithSeparator {
+  position: relative;
+  padding-right: 1rem; /* space so content doesn't overlap with the line */
+  margin-right: 1rem; /* spacing between phases */
+}
+
+.phaseColumnWithBottomLine {
+  border-bottom: 2px solid #002c5f; /* horizontal line */
+  padding-bottom: 1rem; 
+  margin-bottom: 1rem; 
+}
+
+
+.phaseColumnWithSeparator::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 2px; /* thickness of the line */
+  height: 100%;
+  background-color: #002c5f; /* dark blue vertical line */
+}
+

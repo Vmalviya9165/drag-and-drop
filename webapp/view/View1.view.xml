@@ -1,0 +1,161 @@
+<mvc:View
+    controllerName="project2.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:layout="sap.ui.layout"
+    xmlns:dnd="sap.ui.core.dnd"
+>
+    <HBox>
+        <!-- Phase 1 -->
+        <VBox
+            id="phase1Box"
+            width="12%"
+            class="phaseColumn sapUiSmallMarginEnd phaseColumnWithSeparator phaseColumnWithBottomLine"
+        >
+            <dragDropConfig>
+                <dnd:DropInfo
+                    id="dropInfoPhase1"
+                    groupName="Cards123"
+                    dropPosition="On"
+                    drop="onDrop"
+                />
+            </dragDropConfig>
+            <Title textAlign="Center" text="Phase 1" class="fg1"/>
+            <VBox id="panelContainer1" />
+
+        </VBox>
+
+        <!-- Phase 2 -->
+        <VBox
+            id="phase2Box"
+            width="12%"
+            class="phaseColumn sapUiSmallMarginEnd phaseColumnWithSeparator phaseColumnWithBottomLine"
+        >
+            <dragDropConfig>
+                <dnd:DropInfo
+                    id="dropInfoPhase2"
+                    groupName="Cards123"
+                    dropPosition="On"
+                    drop="onDrop"
+                />
+            </dragDropConfig>
+            <Title
+                text="Phase 2"
+                class="fg1"
+            />
+            <VBox id="panelContainer2" />
+        </VBox>
+
+        <!-- Phase 3 -->
+        <VBox
+            id="phase3Box"
+            width="12%"
+            class="phaseColumn sapUiSmallMarginEnd phaseColumnWithSeparator phaseColumnWithBottomLine"
+        >
+            <dragDropConfig>
+                <dnd:DropInfo
+                    id="dropInfoPhase3"
+                    groupName="Cards123"
+                    dropPosition="On"
+                    drop="onDrop"
+                />
+            </dragDropConfig>
+            <Title
+                text="Phase 3"
+                class="fg1"
+            />
+            <VBox id="panelContainer3" />
+        </VBox>
+
+        <!-- Phase 4 -->
+        <VBox
+            id="phase4Box"
+            width="12%"
+            class="phaseColumn sapUiSmallMarginEnd phaseColumnWithSeparator phaseColumnWithBottomLine"
+        >
+            <dragDropConfig>
+                <dnd:DropInfo
+                    id="dropInfoPhase4"
+                    groupName="Cards123"
+                    dropPosition="On"
+                    drop="onDrop"
+                />
+            </dragDropConfig>
+            <Title text="Phase 4" class="fg1"/>
+            <VBox id="panelContainer4" />
+        </VBox>
+
+        <!-- Phase 5 -->
+        <VBox
+            id="phase5Box"
+            width="12%"
+            class="phaseColumn sapUiSmallMarginEnd phaseColumnWithSeparator phaseColumnWithBottomLine"
+        >
+            <dragDropConfig>
+                <dnd:DropInfo
+                    id="dropInfoPhase5"
+                    groupName="Cards123"
+                    dropPosition="On"
+                    drop="onDrop"
+                />
+            </dragDropConfig>
+            <Title text="Phase 5" class="fg1"/>
+            <VBox id="panelContainer5" />
+        </VBox>
+
+        <!-- Phase 6 -->
+        <VBox
+            id="phase6Box"
+            width="12%"
+            class="phaseColumn sapUiSmallMarginEnd phaseColumnWithSeparator phaseColumnWithBottomLine"
+        >
+            <dragDropConfig>
+                <dnd:DropInfo
+                    id="dropInfoPhase6"
+                    groupName="Cards123"
+                    dropPosition="On"
+                    drop="onDrop"
+                />
+            </dragDropConfig>
+            <Title text="Phase 6" class="fg1"/>
+            <VBox id="panelContainer6" />
+        </VBox>
+
+        <!-- Phase 7 -->
+        <VBox
+            id="phase7Box"
+            width="12%"
+            class="phaseColumn sapUiSmallMarginEnd phaseColumnWithSeparator phaseColumnWithBottomLine"
+        >
+            <dragDropConfig>
+                <dnd:DropInfo
+                    id="dropInfoPhase7"
+                    groupName="Cards123"
+                    dropPosition="On"
+                    drop="onDrop"
+                />
+            </dragDropConfig>
+            <Title text="Phase 7" class="fg1"/>
+            <VBox id="panelContainer7" />
+        </VBox>
+
+        <!-- Phase 8 -->
+        <VBox
+            id="phase8Box"
+            width="12%"
+            class="phaseColumn sapUiSmallMarginEnd phaseColumnWithSeparator phaseColumnWithBottomLine"
+        >
+            <dragDropConfig>
+                <dnd:DropInfo
+                    id="dropInfoPhase8"
+                    groupName="Cards123"
+                    dropPosition="On"
+                    drop="onDrop"
+                />
+            </dragDropConfig>
+            <Title text="Phase 8" class="fg1"/>
+            <VBox id="panelContainer8" />
+        </VBox>
+    </HBox>
+</mvc:View>
