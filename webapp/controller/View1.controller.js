@@ -46,7 +46,8 @@ sap.ui.define([
                 // Phase 8
                 { orderId: "1", modelType: "A330 CEO", phase: "8", colorClass: "greenHeader" },
                 { orderId: "1", modelType: "A320 CEO", phase: "8", colorClass: "magentaHeader" },
-                { orderId: "2", modelType: "A330 NEO", phase: "8", colorClass: "blueHeader" }
+                { orderId: "2", modelType: "A330 NEO", phase: "8", colorClass: "blueHeader" },
+                { orderId: "2", modelType: "Ratan Deepak Dubey", phase: "8", colorClass: "blueHeader" }
             ];
 
             aPanels.forEach(oData => {
